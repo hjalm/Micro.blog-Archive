@@ -7,6 +7,38 @@
 	"items": [
 		
 			{
+				"id": "http://hjalm.micro.blog/2026/11/26/and-now-the-differences-come.html",
+				
+				"content_html": "<p>And now the differences come clear. Formatting in Apple Notes is more like a word processor. Formatting in Obsidian is code. Markdown, of course, but surprisingly to me, also HTML</p>\n",
+				"content_text": "And now the differences come clear. Formatting in Apple Notes is more like a word processor. Formatting in Obsidian is code. Markdown, of course, but surprisingly to me, also HTML\n",
+				"date_published": "2026-11-26T18:01:51-06:00",
+				"url": "https://1-1.hjalmer.com/2026/11/26/and-now-the-differences-come.html"
+			},
+			{
+				"id": "http://hjalm.micro.blog/2026/11/26/two-pet-projects-im-planning.html",
+				"title": "Two pet projects I'm planning:",
+				"content_html": "<ol>\n<li><strong>Move into Obsidian</strong> The import of my former Evernote archives went reasonably well. Evernote still costs more per month than I&rsquo;m willing to spend, especially for the amount of data I had brought into it. The Forever✱Notes method helped me get better acquainted with a tool I use and already own, but I wanted something more cross-platform and independent of a single vendor. What I like most about Obsidian are the local Markdown files. Ultimately I can open these in a very simple text editor and manage them with file system tools. The community support and plugins are pretty amazing, and using a desktop class tool. I considered a lot of options for a long time. Installed and tested several.</li>\n<li><strong>Spin up an instance of Jellyfin</strong> Now that I&rsquo;ve got WAV copies of my own discs, considering FLAC and creating a parallel library to my current Plex instance to compare and contrast. The other part of Jellyfin that has my interest piqued is management of ePub and PDF files—which I do not have hosted or browsable except within MacOS and iCloud</li>\n</ol>\n<h2 id=\"bonus\">Bonus</h2>\n<ol start=\"3\">\n<li><strong>Move Plex to Linux</strong> I&rsquo;ve got an aging Windows mid-tower that is on the last sort of supported version of Windows it will receive. I feel like it&rsquo;s a great candidate for Ubuntu Server and Docker. The experiment above will inform what applications and services I install there. There are other alternatives like UmbrelOS that aren&rsquo;t off the table per se</li>\n<li><strong>Watching additional projects:</strong> Matrix, Nostr, Meshtastic, Mastodon, Bluesky, Solid and more. I never forgot <a href=\"https://www.eff.org/cyberspace-independence\">A Declaration of the Independance of Cyberspace</a> and I want to support the ideals as much as I can.</li>\n</ol>\n",
+				"content_text": "1) **Move into Obsidian** The import of my former Evernote archives went reasonably well. Evernote still costs more per month than I'm willing to spend, especially for the amount of data I had brought into it. The Forever✱Notes method helped me get better acquainted with a tool I use and already own, but I wanted something more cross-platform and independent of a single vendor. What I like most about Obsidian are the local Markdown files. Ultimately I can open these in a very simple text editor and manage them with file system tools. The community support and plugins are pretty amazing, and using a desktop class tool. I considered a lot of options for a long time. Installed and tested several.\n2) **Spin up an instance of Jellyfin** Now that I've got WAV copies of my own discs, considering FLAC and creating a parallel library to my current Plex instance to compare and contrast. The other part of Jellyfin that has my interest piqued is management of ePub and PDF files—which I do not have hosted or browsable except within MacOS and iCloud\n\n## Bonus \n3) **Move Plex to Linux** I've got an aging Windows mid-tower that is on the last sort of supported version of Windows it will receive. I feel like it's a great candidate for Ubuntu Server and Docker. The experiment above will inform what applications and services I install there. There are other alternatives like UmbrelOS that aren't off the table per se\n4) **Watching additional projects:** Matrix, Nostr, Meshtastic, Mastodon, Bluesky, Solid and more. I never forgot [A Declaration of the Independance of Cyberspace](https://www.eff.org/cyberspace-independence) and I want to support the ideals as much as I can.\n",
+				"date_published": "2026-11-26T15:58:24-06:00",
+				"url": "https://1-1.hjalmer.com/2026/11/26/two-pet-projects-im-planning.html"
+			},
+			{
+				"id": "http://hjalm.micro.blog/2026/11/26/shots-fired-at-password-since.html",
+				
+				"content_html": "<p>Shots fired at 1Password. Since their Github repository was cracked I assume it&rsquo;s only a matter of time before there&rsquo;s a zero-day to patch. To be fair, they&rsquo;ve been resilient and I&rsquo;ve operated in fear of announcements like this. I&rsquo;ve been using them for almost two decades.</p>\n",
+				"content_text": "Shots fired at 1Password. Since their Github repository was cracked I assume it's only a matter of time before there's a zero-day to patch. To be fair, they've been resilient and I've operated in fear of announcements like this. I've been using them for almost two decades.\n",
+				"date_published": "2026-11-26T14:58:38-06:00",
+				"url": "https://1-1.hjalmer.com/2026/11/26/shots-fired-at-password-since.html"
+			},
+			{
+				"id": "http://hjalm.micro.blog/2026/11/26/h-a-p-p-y.html",
+				
+				"content_html": "<p>H a p p y  T h a n k s g i v i n g !</p>\n<p>Even if you do not celebrate, I hope you get time and space to be with those you love and the opportunity to measure those things in your life that are good.</p>\n",
+				"content_text": "H a p p y  T h a n k s g i v i n g !\n\nEven if you do not celebrate, I hope you get time and space to be with those you love and the opportunity to measure those things in your life that are good.\n",
+				"date_published": "2026-11-26T14:43:25-06:00",
+				"url": "https://1-1.hjalmer.com/2026/11/26/h-a-p-p-y.html"
+			},
+			{
 				"id": "http://hjalm.micro.blog/2026/11/26/dear-apple-i-dont-want.html",
 				
 				"content_html": "<p>Dear <a href=\"https://micro.blog/apple\">@apple</a>,</p>\n<p>I don&rsquo;t want foldable anything. If you&rsquo;ll let me use an iPad Mini or an iPad Pro as a phone instead, I&rsquo;d be even more grateful than I already am for the quality of your products.</p>\n<p>Warmly,</p>\n<p>Hjalmer</p>\n",
